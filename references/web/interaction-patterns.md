@@ -50,6 +50,12 @@
 
 相关模式：[APG Table](https://www.w3.org/WAI/ARIA/apg/patterns/table/)、[APG Grid](https://www.w3.org/WAI/ARIA/apg/patterns/grid/)。
 
+## 分组滚动
+
+通讯录按字母、交易记录按日期分组时，让当前组名留在滚动容器顶部。每组用独立容器包住语义标题和列表，标题设置 `position: sticky; inset-block-start: 0`；上方有常驻工具栏时使用相应偏移。吸顶位置由滚动容器决定，行程由标题所在分组限制。组名只渲染一次，给标题可读背景与合适层级。
+
+验证：A1 离开时 A 仍标识 A2、A3；随着组尾离开，B 连续顶替 A；反向滚动可回到 A。若标题跟错容器，先查祖先的 overflow 与分组边界。这是布局行为，通常由浏览器滚动完成。[CSS Positioned Layout：Sticky positioning](https://www.w3.org/TR/css-position-3/#sticky-pos)
+
 ## 交付检查
 
 每次只测试涉及的路径：触发、默认态、加载、空、错误、禁用/无权限、提交中、成功、关闭/返回、恢复；另测键盘、触摸、读屏名称、文字缩放、窄容器和减少动态。测试清单不是测试通过证明；没有浏览器/辅助技术实测时明确标为待验证。

@@ -36,6 +36,8 @@ Apple 风格前端动画规范。本文只定义 motion: timing、easing、prope
 
 ## 3. Token 模型
 
+选参数前先决定用户会从运动中读到什么。重复筛选可即时显示结果；展开详情可用短转场说明来源；删除列表项时让相邻行补位，把注意力留在原阅读位置。多个元素按主从关系决定同步、接续或保持静止。同组工具提示可在用户开始探索后加快切换。即时、精简和增加动效都是有效选择。参照 [Emil 的编排经验](https://github.com/emilkowalski/skills/tree/8191efe18fc813cc77854c0b7dc10960d18130fa/skills/choreograph)；跟手输入另见[直接操控](direct-manipulation.md)。以下数值是实现起点，实际以任务反馈与可操作性验证。
+
 ### 3.1 Duration
 
 | Token | 值 | 用途 |

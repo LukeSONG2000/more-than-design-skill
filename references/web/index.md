@@ -8,6 +8,9 @@
 |---|---|---|
 | 从自然语言决定交互 | [场景决策](scenario-routing.md) | 组件或交互需要澄清时使用 |
 | 找组件及容易混淆的形态 | [组件地图](component-atlas.md) | 按任务检索中文、英文和口语别名 |
+| 菜单变关闭、复制成功变勾 | [Morphicons 状态图标](../cross-platform/cross-platform-interface-icons.md#morphicons跨平台-svg-状态图标) | 跨平台 SVG 图标预览、绑定与减少动态配置 |
+| 拖动、释放与中途反向 | [直接操控](direct-manipulation.md) | 手指或指针驱动组件时，确定跟手与接手行为 |
+| 跳位、卡顿、响应慢或极端内容 | [Web 界面诊断](ui-diagnostics.md) | 从可复现的症状选择一个验证动作 |
 | 浮层、反馈、表单、检索和列表详情 | [重点交互模式](interaction-patterns.md) | 确定状态、焦点、退出、恢复和响应式行为 |
 | 框架、组件库及专业能力 | [技术选型](stack-selection.md) | 新项目或确有选型需求，不默认重写已有项目 |
 | 检查决策是否适应情境 | [场景验收](scenario-evaluation.md) | 用对照场景检验，不只检查关键词 |

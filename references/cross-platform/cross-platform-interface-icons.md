@@ -142,6 +142,15 @@ Windows 11 原生应用优先 [Segoe Fluent Icons](https://learn.microsoft.com/w
 
 禁止为了“品牌统一”让所有端使用同一个平台图标字体。正确的一致性是相同操作得到相同结果，而不是相同轮廓。
 
+### Morphicons：跨平台 SVG 状态图标
+
+当**同一控件的两个状态**需要用连续形变表达时，可选 Morphicons。例如侧栏打开后，菜单图标变为关闭图标；点击成功复制后，复制图标短暂变为勾。静态导航图标继续使用已有图标集，App Icon 仍走品牌资产流程。
+
+- **预览与选图：** 在[官方 Playground](https://www.morphicons.com/)选择源图和目标图，拖动进度查看中间形状，再在控件实际尺寸检查两端是否容易识别。Morphicons 是 SVG 形变库；输入使用图标数据（如 Lucide 的 `IconNode` 或 SVG 路径 `d`），渲染好的框架组件与图标数据是不同输入。
+- **实现入口：** 项目选用时安装 `npm install morphicons`。按 [npm 2.0.2 包清单](https://registry.npmjs.org/morphicons/2.0.2)，React、Vue、Svelte、Astro 各有绑定；普通网页可用 `morphicons/dom` 或 `morphicons/element`。React Native 使用 `morphicons/react-native` 并核对 `react-native-svg` 对等依赖。此处记录库的支持范围；SwiftUI、Compose、WinUI 等原生 UI 仍依各平台图标路径选型。
+- **行为与验收：** 用真实业务状态驱动目标图标（复制成功后才显示勾）；给交互控件提供可访问名称和对应状态，例如菜单按钮的 `aria-expanded`。优先显式设置 `reducedMotion="user"` 跟随系统偏好；官网预览用于选形，项目中另验快速反向切换与减少动态时的最终状态。参数按[上游用法](https://github.com/guillermolg00/morphicons#usage)核对项目版本。
+- **授权：** 库代码使用 [MIT 许可证](https://github.com/guillermolg00/morphicons/blob/main/LICENSE)；输入图标的使用和分发遵循各素材库条款。跨平台共享时选用许可覆盖目标平台的 SVG，Apple 专属符号仍按 Apple 条款使用。
+
 ## 7. 无障碍与验收
 
 - 图标按钮的 accessible name 描述动作，例如“删除文件”，不要描述形状“垃圾桶”。
